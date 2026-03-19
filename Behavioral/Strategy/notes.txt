@@ -1,0 +1,13 @@
+Implementation details - 
+
+- The class that is using the algorithm is called the context.
+- The context must have a field to store the reference to the implementing algorithm class which is called the strategy.
+
+"The context delegates the word to a linked strategy"
+
+
+* The context is not responsible for selecting the appropriate strategy. The client must pass the desired strategy to the context.
+
+* Hence, changes in a strategy must generally not change the context code. You simply add a new strategy and update the client.
+
+* Here, I will implement a simple example of Strategies for sorting.
